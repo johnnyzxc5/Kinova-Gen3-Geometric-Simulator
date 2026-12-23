@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Four tutorials with runnable code and an interactive window, `play_with_the_arm`.
+- Shorter front page. The technical comparison of the two versions moved to `docs/TWO_FORMULATIONS.md`.
+- Corrected the documented torque limits: 39 N m in joints 1 to 3 and 9 N m in joints 4 to 6. The code already used these values.
+
 ## 0.1.0 - 2026-10-13
 
 - Geometric six-joint Kinova Gen3 mechanical model using pinned manufacturer link data.
